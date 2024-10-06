@@ -38,8 +38,8 @@ Let's list the revelants fields for the different list we want to get
 * Tipo del bien subastado: **3** | BIEN.TIPO | [I:Inmueble, V: vehicles] | -> example -> `campo[3]=BIEN.TIPO&dato[3]=I`
 * Subtipo del bien subastado: **4** | sin campo/no field | [501:Vivienda, 9101: Turismo] | example -> `dato[4]=501`
 * Provincia: **8** | BIEN.COD_PROVINCIA | [03: Alicante, 30: Murcia, 46: Valencia, 02: Albacete] | example -> campo[8]=BIEN.COD_PROVINCIA&dato[8]=03
-* Fecha Inicio Subasta: **18** | SUBASTA.FECHA_INICIO | dato[18][0] `dd/mm/yyyy` - dato[18][1] `dd/mm/yyyy` | -> example -> `campo[18]=SUBASTA.FECHA_INICIO&dato[18][0]=23/10/2024&dato[18][1]=01/11/2024`
-* Fecha Fin Subasta: **17** | SUBASTA.FECHA_FIN | dato[17][0] `dd/mm/yyyy` - dato[17][1] `dd/mm/yyyy` | -> example -> `campo[18]=SUBASTA.FECHA_INICIO&dato[17][0]=23/10/2024&dato[17][1]=01/11/2024`
+* Fecha Inicio Subasta: **18** | SUBASTA.FECHA_INICIO | dato[18][0] `yyyy-mm-dd` - dato[18][1] `yyyy-mm-dd` | -> example ->  `campo[18]=SUBASTA.FECHA_INICIO&dato[18][0]=2024-10-23&dato[18][1]=2024-10-24`
+* Fecha Fin Subasta: **17** | SUBASTA.FECHA_FIN | dato[17][0] `yyyy-mm-dd` - dato[17][1] `yyyy-mm-dd` | -> example -> `campo[17]=SUBASTA.FECHA_FIN&dato[17][0]=2024-10-23&dato[17][1]=2024-10-24`
 
 ### Provincias
 
