@@ -55,4 +55,4 @@ Things to consider:
 
 ## Resource Fields
 
-see [Resource Fields](Ginxo/ml-auction-classifier/wiki/Resource-Fields)
+see [Resource Fields](/Ginxo/ml-auction-classifier/wiki/Resource-Fields)
