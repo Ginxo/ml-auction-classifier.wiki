@@ -45,7 +45,9 @@ Let's list the revelants fields for the different list we want to get
 
 ### type of views
 * (Sin lotes) Información general/Auditoría gestora/Bienes/Relacionados/Pujas
+  * Info in main tab
 * (Con lotes) Información general/Auditoría gestora/Lotes/Relacionados/Pujas
+  * Info in each row from "Lotes" tab
 
 
 ## Expected output
