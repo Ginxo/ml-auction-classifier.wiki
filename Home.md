@@ -37,7 +37,7 @@ Let's list the revelants fields for the different list we want to get
 * Estado de la subasta: **2** | SUBASTA.ESTADO.CODIGO | [EJ:on going, PU: next] | example -> `campo[2]=SUBASTA.ESTADO.CODIGO&dato[2]=EJ`
 * Tipo del bien subastado: **3** | BIEN.TIPO | [I:Inmueble, V: vehicles] | -> example -> `campo[3]=BIEN.TIPO&dato[3]=I`
 * Subtipo del bien subastado: **4** | sin campo/no field | [501:Vivienda, 9101: Turismo] | example -> `dato[4]=501`
-* Provincia: **8** | BIEN.COD_PROVINCIA | [03: Alicante, 30: Murcia, 46: Valencia, 02: Albacete, empty: all, see [Provincias](/Ginxo/ml-auction-classifier/wiki/Provincias)] | example -> campo[8]=BIEN.COD_PROVINCIA&dato[8]=03
+* Provincia: **8** | BIEN.COD_PROVINCIA | [03: Alicante, 30: Murcia, 46: Valencia, 02: Albacete, empty: all, see [Provincias](Provincias)] | example -> campo[8]=BIEN.COD_PROVINCIA&dato[8]=03
 * Fecha Inicio Subasta: **18** | SUBASTA.FECHA_INICIO | dato[18][0] `yyyy-mm-dd` - dato[18][1] `yyyy-mm-dd` | -> example ->  `campo[18]=SUBASTA.FECHA_INICIO&dato[18][0]=2024-10-23&dato[18][1]=2024-10-24`
 * Fecha Fin Subasta: **17** | SUBASTA.FECHA_FIN | dato[17][0] `yyyy-mm-dd` - dato[17][1] `yyyy-mm-dd` | -> example -> `campo[17]=SUBASTA.FECHA_FIN&dato[17][0]=2024-10-23&dato[17][1]=2024-10-24`
 
@@ -55,4 +55,4 @@ Things to consider:
 
 ## Resource Fields
 
-see [Resource Fields](/Ginxo/ml-auction-classifier/wiki/Resource-Fields)
+see [Resource Fields](Resource-Fields)
