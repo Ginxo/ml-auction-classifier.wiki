@@ -43,21 +43,16 @@ Let's list the revelants fields for the different list we want to get
 
 ## To read info
 
+Things to consider:
+* Attach "Avisos" kind of info
+
 ### type of views
 * (Sin lotes) Información general/Auditoría gestora/Bienes/Relacionados/Pujas
   * Info in main tab
 * (Con lotes) Información general/Auditoría gestora/Lotes/Relacionados/Pujas
-  * Info in each row from "Lotes" tab
+  * Info in each idTabLote* url from "Lotes" tab
 
 
-## Expected output
-* Value
-* Claimed value
-* Auction range amount
-* Deposit Amount
-* Address
-* Estimated value for the address
-* Estimated rent for the address
-* Renting revenue per month/year
-* Sale revenue
-* Calification (A++,A+, A, B, C, D)
+## Resource Fields
+
+see [Resource Fields](Ginxo/ml-auction-classifier/wiki/Resource-Fields)
