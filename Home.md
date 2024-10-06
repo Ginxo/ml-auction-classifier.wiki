@@ -96,3 +96,22 @@ Let's list the revelants fields for the different list we want to get
 * 51 - Ceuta
 * 52 - Melilla
 * 00 - No consta
+
+## To read info
+
+### type of views
+* (Sin lotes) Información general/Auditoría gestora/Bienes/Relacionados/Pujas
+* (Con lotes)
+
+
+## Expected output
+* Value
+* Claimed value
+* Auction range amount
+* Deposit Amount
+* Address
+* Estimated value for the address
+* Estimated rent for the address
+* Renting revenue per month/year
+* Sale revenue
+* Calification (A++,A+, A, B, C, D)
